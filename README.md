@@ -169,16 +169,16 @@ IoT is a network of internet-connected devices that collect and exchange informa
 
 ### Illustrative Rubric Evaluation
 
-| Evaluation Criteria | ChatGPT | Claude | GitHub Copilot |
-|---|---:|---:|---:|
-| Accuracy | 4 | 5 | 4 |
-| Coherence | 5 | 4 | 3 |
-| Simplicity | 5 | 4 | 4 |
-| Speed | 4 | 3 | 5 |
-| User Experience | 5 | 4 | 4 |
-| **Total Marks** | **23/25** | **20/25** | **20/25** |
-| **Percentage** | **92%** | **80%** | **80%** |
-| **Rank** | **1** | **2** | **2** |
+| Evaluation Criteria | ChatGPT | Claude | 
+|---|---:|---:|
+| Accuracy | 4 | 5 |
+| Coherence | 5 | 4 | 
+| Simplicity | 5 | 4 | 
+| Speed | 4 | 3 | 
+| User Experience | 5 | 4 | 
+| **Total Marks** | **23/25** | **20/25** | 
+| **Percentage** | **92%** | **80%** | 
+| **Rank** | **1** | **2** |
 
 
 ## Result
