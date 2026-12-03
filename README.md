@@ -146,24 +146,6 @@ IoT is a network of internet-connected devices that collect and exchange informa
 
 **Observation:** Both outputs follow the requested table format and provide organized information.
 
-## Prompt Upgradation Flowchart
-
-```mermaid
-flowchart TD
-    A([Start]) --> B[Select text summarization]
-    B --> C[Basic Prompt]
-    C --> D[Role Prompt]
-    D --> E[Context Prompt]
-    E --> F[Constraint Prompt]
-    F --> G[Output Format Prompt]
-    G --> H[ChatGPT Output]
-    G --> I[Claude Sample Output]
-    H --> J[Rubric Evaluation]
-    I --> J
-    J --> K[Final User-Defined Output]
-    K --> L([Stop])
-```
-
 ## Comparison of Prompt Structures
 
 | Prompt Type | ChatGPT | Claude  |
